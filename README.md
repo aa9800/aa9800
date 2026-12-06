@@ -1,7 +1,7 @@
-<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Edge Physical AI / Robotics. Konkuk University GLOCAL, Biotechnology + Computer Engineering.">
+<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Konkuk University GLOCAL, Biotechnology + Computer Engineering.">
 
-**Biotechnology student (double major in Computer Engineering) building edge Physical AI robots for real labs.**<br>
-생명공학과 컴퓨터공학을 함께 공부하며, 실제 연구실에서 쓰는 엣지 Physical AI 로봇을 만듭니다.
+**Biotechnology student (double major in Computer Engineering) building edge Physical AI robots.**<br>
+생명공학과 컴퓨터공학을 함께 공부하며, 엣지 Physical AI 로봇을 만듭니다.
 
 <samp>Portfolio <a href="https://aa9800.github.io">aa9800.github.io</a> · Email <a href="mailto:a980000a@gmail.com">a980000a@gmail.com</a></samp>
 
