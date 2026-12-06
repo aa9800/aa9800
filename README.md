@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td width="300" valign="top"><a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-twin.jpg" width="300" alt="LabKeeper digital twin top view of the lab (sample inventory)"></a></td>
+<td width="300" valign="top"><a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-twin.jpg" width="300" alt="LabKeeper digital twin top view of the lab (sample inventory)"></a><br><sub>Digital twin view. Inventory shown is sample data served by a local mock, not the live lab.</sub></td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
 Raspberry Pi 5 robot for lab security and inventory. YOLO11n on NCNN runs at about 25.6 FPS (320 input) on the Pi, and an Isaac Sim digital twin maps the lab 1:1.<br><br>
