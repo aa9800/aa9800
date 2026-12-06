@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td width="300" valign="top"><a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-twin.jpg" width="300" alt="LabKeeper: Isaac Sim digital twin map of the lab"></a></td>
+<td width="300" valign="top"><a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-twin.jpg" width="300" alt="LabKeeper digital twin top view of the lab (sample inventory)"></a></td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
 Raspberry Pi 5 robot for lab security and inventory. YOLO11n on NCNN runs at about 25.6 FPS (320 input) on the Pi, and an Isaac Sim digital twin maps the lab 1:1.<br><br>
@@ -21,7 +21,7 @@ Team of two. I built the robot software, edge AI vision, digital twin, virtual l
 </td>
 </tr>
 <tr>
-<td width="300" valign="top"><a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-robot.jpg" width="300" alt="MechaDog quadruped robot walking a taped floor grid"></a></td>
+<td width="300" valign="top"><a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-twin.jpg" width="300" alt="MechaDog control dashboard in 3D view with the built-in example factory scene"></a></td>
 <td valign="top">
 <a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a><br>
 Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a>.<br><br>
@@ -41,7 +41,7 @@ Solo project.<br>
 </td>
 </tr>
 <tr>
-<td width="300" valign="top"><a href="https://github.com/aa9800/Mirea"><img src="assets/study-archive.jpg" width="300" alt="Study Archive: list of coursework folders in the repository"></a></td>
+<td width="300" valign="top"><a href="https://github.com/aa9800/Mirea"><img src="assets/study-archive.jpg" width="300" alt="Study Archive list page with coursework entries"></a></td>
 <td valign="top">
 <a href="https://github.com/aa9800/Mirea"><b>Study Archive</b></a><br>
 Coursework archive that auto-commits each entry to GitHub.<br><br>
