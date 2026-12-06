@@ -1,4 +1,4 @@
-### Hi, I'm TODO(name) 👋
+### Hi, I'm Haedong Yeo 👋
 
 Biotechnology student (double major in Computer Engineering) building edge Physical AI robots for real labs.
 
