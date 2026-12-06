@@ -14,7 +14,7 @@ Biotechnology student (double major in Computer Engineering) building edge Physi
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**LabKeeper**](https://github.com/aa9800/LabBot) | Edge Physical AI robot for lab security and inventory. I led it end to end; a teammate contributed web console features. | Raspberry Pi 5 · YOLO11n on NCNN · Isaac Sim digital twin · Supabase |
+| [**LabKeeper**](https://github.com/aa9800/LabBot) | Edge Physical AI robot for lab security and inventory. Team of two: I built the robot software, edge AI, digital twin, admin and safety features and Supabase backend; a teammate built the first web frontend. | Raspberry Pi 5 · YOLO11n on NCNN · Isaac Sim digital twin · Supabase |
 | [**MechaDog**](https://github.com/aa9800/mechadog) | Quadruped robot that runs night security patrols and industrial-safety inspections as separate operating modes. Team project (original: PJW-1/mechadog); I built the control dashboard integration, LiDAR integration, patrol logic and voice assistant. | YOLOX-S on ONNX Runtime · Qwen2-VL-2B (local VLM) · LiDAR · FastAPI + WebSocket |
 | [**Sillage**](https://github.com/aa9800/Sillage) | Interactive fragrance-blending web app with RAG curation and MCP tools. | React · FastAPI · RAG · MCP · Blender (Cycles) · OKLab color mixing |
 | [**Study Archive**](https://github.com/aa9800/Mirea) | Personal coursework archive that auto-uploads entries to GitHub. | React + Vite + TypeScript · Node.js + Express · GitHub auto-commit · Gemini/Claude API (optional) |
