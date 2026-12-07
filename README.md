@@ -17,7 +17,7 @@
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
-Raspberry Pi 5 robot for lab security and inventory. Runs YOLO11n on NCNN at about 25.6 FPS (320 input) on the Pi, paired with a 1:1 Isaac Sim digital twin.<br><br>
+Raspberry Pi 5 robot for lab security and inventory. YOLO11n on NCNN runs at about 25.6 FPS (320 input) on the Pi, and an Isaac Sim digital twin maps the lab 1:1.<br><br>
 <img src="assets/meter-labkeeper.png" width="300" alt="My share: about 81% of surviving lines"><br>
 <b>Role (Team of 2):</b> Built the robot software, edge AI vision, digital twin, virtual lab, admin and safety features, and Supabase backend (about 81% of surviving lines by git blame); teammate built the first web frontend.<br>
 <sub><samp>Raspberry Pi 5 · YOLO11n / NCNN · Isaac Sim · Supabase</samp></sub>
@@ -34,6 +34,19 @@ Quadruped patrol robot with a factory-safety mode and a night-guard mode with ba
 <img src="assets/meter-mechadog.png" width="300" alt="My share: 127 of 501 pull requests"><br>
 <b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Authored 127 of 501 PRs covering control dashboard integration, LiDAR integration, patrol logic, and the Korean voice assistant.<br>
 <sub><samp>YOLOX-S / ONNX Runtime · Qwen2-VL-2B · LiDAR · FastAPI + WebSocket</samp></sub>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://github.com/aa9800/npu-on-device"><img src="assets/npu-v5-ap50.jpg" width="300" alt="Per-class AP50 of the V5 YOLOv8s model on the Open Images single-object test, 13 classes"></a><br>
+<sub>V5 per-class AP50 on real single-object photos (Open Images test, 13 classes), before HEF compile.</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/aa9800/npu-on-device"><b>NPU On-Device</b></a><br>
+Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: YOLOv8s for 15 classes compiled to an INT8 HEF, with tracking and in/out counting. On the Pi, detection takes 18.7 ms per frame on the NPU versus 391 ms on the CPU. Not yet evaluated in a real refrigerator.<br><br>
+<img src="assets/meter-npu.png" width="300" alt="My share: the food Pi, one of three Pis"><br>
+<b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8% on real single-object photos), HEF compile and the Pi app; teammates built the face Pi and the server Pi.<br>
+<sub><samp>YOLOv8s · Hailo-8L (INT8 HEF) · ByteTrack · Raspberry Pi 5</samp></sub>
 </td>
 </tr>
 <tr>
@@ -66,7 +79,7 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 
 | Area | Stack |
 | :--- | :--- |
-| **Physical AI & Edge** | Raspberry Pi 5 · YOLO11n / NCNN · YOLOX-S / ONNX Runtime · LiDAR |
+| **Physical AI & Edge** | Raspberry Pi 5 · Hailo-8L NPU · YOLO11n / NCNN · YOLOv8s / HEF · YOLOX-S / ONNX Runtime · LiDAR |
 | **Simulation & 3D** | Isaac Sim · Blender (Cycles) |
 | **LLM Tools & VLM** | Qwen2-VL-2B · RAG · MCP |
 | **Web & Backend** | React · Vite · TypeScript · FastAPI · WebSocket · Node.js · Express · Supabase |
