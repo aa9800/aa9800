@@ -39,13 +39,13 @@ Quadruped patrol robot with a factory-safety mode and a night-guard mode with ba
 <tr>
 <td width="300" valign="top">
 <a href="https://github.com/aa9800/npu-on-device"><img src="assets/npu-v5-ap50.jpg" width="300" alt="Per-class AP50 of the V5 YOLOv8s model on the Open Images single-object test, 13 classes"></a><br>
-<sub>V5 per-class AP50 on real single-object photos (Open Images test, 13 classes), before HEF compile.</sub>
+<sub>V5 per-class AP50 on real single-object photos (Open Images test, 13 classes, GPU FP32), before HEF compile.</sub>
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/npu-on-device"><b>NPU On-Device</b></a><br>
 Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: YOLOv8s for 15 classes compiled to an INT8 HEF, with tracking and in/out counting. On the Pi, detection takes 18.7 ms per frame on the NPU versus 391 ms on the CPU. Not yet evaluated in a real refrigerator.<br><br>
 <img src="assets/meter-npu.png" width="300" alt="My share: the food Pi, one of three Pis"><br>
-<b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8% on real single-object photos), HEF compile and the Pi app; teammates built the face Pi and the server Pi.<br>
+<b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8%, Open Images single-object test, 13 classes, GPU FP32 before HEF compile), HEF compile and the Pi app; teammates built the face Pi and the server Pi.<br>
 <sub><samp>YOLOv8s · Hailo-8L (INT8 HEF) · ByteTrack · Raspberry Pi 5</samp></sub>
 </td>
 </tr>
