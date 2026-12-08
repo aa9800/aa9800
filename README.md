@@ -43,9 +43,9 @@ Quadruped patrol robot with a factory-safety mode and a night-guard mode with ba
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/npu-on-device"><b>NPU On-Device</b></a><br>
-Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: YOLOv8s for 15 classes compiled to an INT8 HEF, with tracking and in/out counting. On the Pi, detection takes 18.7 ms per frame on the NPU versus 391 ms on the CPU. Not yet evaluated in a real refrigerator.<br><br>
+Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: 15-class YOLOv8s compiled to an INT8 HEF, with tracking and in/out counting. On the Pi, detection takes 18.7 ms per frame on the NPU versus 391 ms on the CPU. Not yet evaluated in a real refrigerator.<br><br>
 <img src="assets/meter-npu.png" width="300" alt="My share: the food Pi, one of three Pis"><br>
-<b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8%, Open Images single-object test, 13 classes, GPU FP32 before HEF compile), HEF compile and the Pi app; teammates built the face Pi and the server Pi.<br>
+<b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8%, Open Images single-object test, 13 classes, GPU FP32 before HEF compile), HEF compile, and the Pi app; teammates built the face Pi and the server Pi.<br>
 <sub><samp>YOLOv8s · Hailo-8L (INT8 HEF) · ByteTrack · Raspberry Pi 5</samp></sub>
 </td>
 </tr>
@@ -70,7 +70,19 @@ Fragrance-blending web app with RAG curation, MCP tools, and Blender-rendered bo
 Coursework archive that auto-commits each entry to GitHub.<br><br>
 <img src="assets/meter-solo.png" width="300" alt="My share: solo project"><br>
 <b>Role:</b> Solo project.<br>
-<sub><samp>React + Vite + TypeScript · Node.js + Express</samp></sub>
+<sub><samp>React · TypeScript · Vite · Node.js + Express</samp></sub>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://github.com/aa9800/travel-planner"><img src="assets/tripflow-home.jpg" width="300" alt="TripFlow home page in English, captured in a local development environment"></a><br>
+<sub>Home page captured in a local development environment (English UI).</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
+Travel planner that extracts place candidates from YouTube travel video captions (yt-dlp, rule-based + optional Gemini), verifies them via Kakao Maps in Korea and Google Maps abroad, and displays per-day routes with leg travel times and distances once you arrange places by day. It does not auto-generate a full itinerary from a video alone.<br><br>
+<b>Role (Graduation team project):</b> Led overall planning, service scope, and UX design as team lead; took over solo in 2026 to rework it for public release, directing and reviewing security fixes, tests, Docker setup, Korean/English switching, and a UI redesign with Claude Code.<br>
+<sub><samp>React · TypeScript · Vite · Node.js + Express · MySQL · Redis · Google / Kakao Maps</samp></sub>
 </td>
 </tr>
 </table>
@@ -82,4 +94,4 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 | **Physical AI & Edge** | Raspberry Pi 5 · Hailo-8L NPU · YOLO11n / NCNN · YOLOv8s / HEF · YOLOX-S / ONNX Runtime · LiDAR |
 | **Simulation & 3D** | Isaac Sim · Blender (Cycles) |
 | **LLM Tools & VLM** | Qwen2-VL-2B · RAG · MCP |
-| **Web & Backend** | React · Vite · TypeScript · FastAPI · WebSocket · Node.js · Express · Supabase |
+| **Web & Backend** | React · TypeScript · Vite · FastAPI · WebSocket · Node.js · Express · MySQL · Redis · Supabase · Google / Kakao Maps |
