@@ -75,13 +75,13 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 </tr>
 <tr>
 <td width="300" valign="top">
-<a href="https://github.com/aa9800/travel-planner"><img src="assets/tripflow-home.jpg" width="300" alt="TripFlow home page in English, captured in a local development environment"></a><br>
+<a href="https://github.com/aa9800/travel-planner"><img src="assets/tripflow-home.jpg" width="300" alt="TripFlow home page: hero banner, the four-step flow from video to shared route, and the language toggle"></a><br>
 <sub>Home page captured in a local development environment (English UI).</sub>
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
 Travel planner that extracts place candidates from YouTube travel video captions (yt-dlp, rule-based + optional Gemini), verifies them via Kakao Maps in Korea and Google Maps abroad, and displays per-day routes with leg travel times and distances once you arrange places by day. It does not auto-generate a full itinerary from a video alone.<br><br>
-<b>Role (Graduation team project):</b> Led overall planning, service scope, and UX design as team lead; took over solo in 2026 to rework it for public release, directing and reviewing security fixes, tests, Docker setup, Korean/English switching, and a UI redesign with Claude Code.<br>
+<b>Role (Graduation team project):</b> Led overall planning and the content and UX design of the service as team lead; took over solo in 2026 to rework it for public release, directing and reviewing security fixes, tests, Docker setup, Korean/English switching, and a UI redesign with Claude Code.<br>
 <sub><samp>React · TypeScript · Vite · Node.js + Express · MySQL · Redis · Google / Kakao Maps</samp></sub>
 </td>
 </tr>
