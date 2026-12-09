@@ -81,7 +81,7 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 <td valign="top">
 <a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
 Travel planner that extracts place candidates from YouTube travel video captions (yt-dlp, rule-based + optional Gemini), verifies them via Kakao Maps in Korea and Google Maps abroad, and displays per-day routes with leg travel times and distances once you arrange places by day. It does not auto-generate a full itinerary from a video alone.<br><br>
-<b>Role (Graduation team project):</b> Led overall planning and the content and UX design of the service as team lead; took over solo in 2026 to rework it for public release, directing and reviewing security fixes, tests, Docker setup, Korean/English switching, and a UI redesign with Claude Code.<br>
+<b>Role (Graduation team project):</b> Led planning and the content and UX design as team lead. In 2026 I took it over solo for a public release (security fixes and tests, Docker setup, Korean/English UI, a full redesign, daily API caps). AI coding tools (Claude Code, agy) wrote the code; I set the direction and reviewed every change.<br>
 <sub><samp>React · TypeScript · Vite · Node.js + Express · MySQL · Redis · Google / Kakao Maps</samp></sub>
 </td>
 </tr>
