@@ -42,7 +42,7 @@ Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: 15-cla
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
-Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the field demo the robot completed its four-zone route in about 6 minutes.<br><br>
+Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the team's field demo on 2026-10-06, the robot completed its four-zone patrol route in about 6 minutes.<br><br>
 <b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Authored 127 of 501 PRs covering control dashboard integration, LiDAR integration, patrol logic, and the Korean voice assistant.<br>
 <sub><samp>YOLOX-S / ONNX Runtime · Qwen2-VL-2B · LiDAR · FastAPI + WebSocket</samp></sub>
 </td>
