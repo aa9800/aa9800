@@ -4,7 +4,7 @@
 
 **I build robot simulations in Isaac Sim and vision systems for real robots, and I measure both.**<br>
 B.S. in Biotechnology with a double major in Computer Engineering, Konkuk University GLOCAL Campus (2026).<br>
-Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기기에 비전 시스템을 올립니다. 두 쪽 모두 수치로 확인합니다.
+Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기기에 비전 시스템을 올립니다. 시뮬레이션도 실물도 측정해서 확인합니다.
 
 <samp><a href="https://aa9800.github.io">Portfolio (aa9800.github.io)</a> · <a href="mailto:a980000a@gmail.com">a980000a@gmail.com</a></samp>
 
@@ -18,8 +18,8 @@ Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
-A lab robot that exists twice: on a Raspberry Pi 5 and in Isaac Sim. The 14 × 26 m virtual lab is generated as a USD scene from Python, and a headless test drives the 23-point patrol route. On the Pi, an earlier 11-class YOLO11n ran at about 25.6 FPS (NCNN, 320 input).<br><br>
-<b>Role (Team of 2):</b> Built the Isaac Sim lab and simulated robot, the robot software, edge vision, admin and safety features, and the Supabase backend; teammate built the first web frontend. AI coding tools (Claude) helped write the code.<br>
+A robot for biotech labs, built twice: once on a Raspberry Pi 5 and once in Isaac Sim. One web console can control either of them.<br><br>
+<b>Role (Team of 2):</b> The Isaac Sim lab and simulated robot, the software and vision on the real robot, and the backend. My teammate built the first web frontend. AI coding tools (Claude) helped write the code.<br>
 <sub><samp>Isaac Sim · OpenUSD · Raspberry Pi 5 · YOLO11n / NCNN</samp></sub>
 </td>
 </tr>
@@ -30,8 +30,8 @@ A lab robot that exists twice: on a Raspberry Pi 5 and in Isaac Sim. The 14 × 2
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
-Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the team's field demo on 2026-10-06, the robot completed its four-zone patrol route in about 6 minutes.<br><br>
-<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> LiDAR localization on a saved map and patrol route following, the LD19 relay firmware in C++ on an ESP32, mount-angle calibration, and a tool that turns the LiDAR map into collision walls for Isaac Sim. A teammate wrote the first version of mapping and localization. Also dashboard integration and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
+A four-legged patrol robot that works either as a night guard or as a factory safety checker. A person confirms alarms on the control screen and can stop the robot at any time. Our team won the Excellence Award (우수상) at the final showcase of a youth Physical AI work-experience program in December 2026.<br><br>
+<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Finding the robot's position on a LiDAR map and following the patrol route, the C++ firmware that sends LiDAR scans over Wi-Fi, and a tool that turns the map into walls in Isaac Sim. A teammate wrote the first version of mapping and localization. I also worked on the dashboard and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
 <sub><samp>LD19 LiDAR · ROS 2 · ESP32 (C++) · Isaac Sim (USD) · FastAPI</samp></sub>
 </td>
 </tr>
