@@ -1,10 +1,10 @@
-<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Computer vision for robots and edge devices, measured on real hardware. LabKeeper, NPU On-Device, MechaDog.">
+<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Robot simulation in Isaac Sim, and vision on real robots. LabKeeper, MechaDog, NPU On-Device.">
 
 # Haedong Yeo
 
-**I build computer vision systems for robots and edge devices, then measure how they perform on real hardware.**<br>
+**I build robot simulations in Isaac Sim and vision systems for real robots, and I measure both.**<br>
 B.S. in Biotechnology with a double major in Computer Engineering, Konkuk University GLOCAL Campus (2026).<br>
-생명공학과 컴퓨터공학을 전공했고, 로봇과 엣지 기기에 비전 시스템을 올려 실제 하드웨어에서 측정합니다.
+Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기기에 비전 시스템을 올립니다. 두 쪽 모두 수치로 확인합니다.
 
 <samp><a href="https://aa9800.github.io">Portfolio (aa9800.github.io)</a> · <a href="mailto:a980000a@gmail.com">a980000a@gmail.com</a></samp>
 
@@ -18,9 +18,21 @@ B.S. in Biotechnology with a double major in Computer Engineering, Konkuk Univer
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
-Raspberry Pi 5 robot for lab security and inventory. YOLO11n on NCNN runs at about 25.6 FPS (320 input) on the Pi, and an Isaac Sim digital twin maps the lab 1:1.<br><br>
-<b>Role (Team of 2):</b> Built the robot software, edge AI vision, digital twin, virtual lab, admin and safety features, and Supabase backend (about 81% of surviving lines by git blame); teammate built the first web frontend.<br>
-<sub><samp>Raspberry Pi 5 · YOLO11n / NCNN · Isaac Sim · Supabase</samp></sub>
+A lab robot that exists twice: on a Raspberry Pi 5 and in Isaac Sim. The 14 × 26 m virtual lab is generated as a USD scene from Python, and a headless test drives the 23-point patrol route. On the Pi, an earlier 11-class YOLO11n ran at about 25.6 FPS (NCNN, 320 input).<br><br>
+<b>Role (Team of 2):</b> Built the Isaac Sim lab and simulated robot, the robot software, edge vision, admin and safety features, and the Supabase backend; teammate built the first web frontend. AI coding tools (Claude) helped write the code.<br>
+<sub><samp>Isaac Sim · OpenUSD · Raspberry Pi 5 · YOLO11n / NCNN</samp></sub>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-twin.jpg" width="300" alt="MechaDog control dashboard in 3D view with the built-in example factory scene"></a><br>
+<sub>3D control dashboard showing the built-in example factory scene.</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
+Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the team's field demo on 2026-10-06, the robot completed its four-zone patrol route in about 6 minutes.<br><br>
+<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> LiDAR integration: LD19 relay firmware in C++ on an ESP32, mount-angle calibration, the ROS 2 pose bridge, and a tool that turns the LiDAR map into Isaac Sim walls. Also dashboard integration, patrol logic and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
+<sub><samp>LD19 LiDAR · ROS 2 · ESP32 (C++) · Isaac Sim (USD) · FastAPI</samp></sub>
 </td>
 </tr>
 <tr>
@@ -33,18 +45,6 @@ Raspberry Pi 5 robot for lab security and inventory. YOLO11n on NCNN runs at abo
 Refrigerator produce recognition on a Raspberry Pi 5 with a Hailo-8L NPU: 15-class YOLOv8s compiled to an INT8 HEF, with tracking and in/out counting. On the Pi, detection takes 18.7 ms per frame on the NPU versus 391 ms on the CPU. Not yet evaluated in a real refrigerator.<br><br>
 <b>Role (Team of 3):</b> Built the food Pi: data, training (mAP50 58.8%, Open Images single-object test, 13 classes, GPU FP32 before HEF compile), HEF compile, and the Pi app; teammates built the face Pi and the server Pi.<br>
 <sub><samp>YOLOv8s · Hailo-8L (INT8 HEF) · ByteTrack · Raspberry Pi 5</samp></sub>
-</td>
-</tr>
-<tr>
-<td width="300" valign="top">
-<a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-twin.jpg" width="300" alt="MechaDog control dashboard in 3D view with the built-in example factory scene"></a><br>
-<sub>3D control dashboard showing the built-in example factory scene.</sub>
-</td>
-<td valign="top">
-<a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
-Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the team's field demo on 2026-10-06, the robot completed its four-zone patrol route in about 6 minutes.<br><br>
-<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Authored 127 of 501 PRs covering control dashboard integration, LiDAR integration, patrol logic, and the Korean voice assistant.<br>
-<sub><samp>YOLOX-S / ONNX Runtime · Qwen2-VL-2B · LiDAR · FastAPI + WebSocket</samp></sub>
 </td>
 </tr>
 </table>
@@ -71,7 +71,7 @@ Fragrance-blending web app with RAG curation, MCP tools, and Blender-rendered bo
 <td valign="top">
 <a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
 Travel planner that extracts place candidates from YouTube travel video captions (yt-dlp, rule-based + optional Gemini), verifies them via Kakao Maps in Korea and Google Maps abroad, and displays per-day routes with leg travel times and distances once you arrange places by day. It does not auto-generate a full itinerary from a video alone.<br><br>
-<b>Role (Graduation team project):</b> Led planning and the content and UX design as team lead. In 2026 I took it over solo for a public release (security fixes and tests, Docker setup, Korean/English UI, a full redesign, daily API caps). For that rework, AI coding tools (Claude Code, agy) wrote the code; I set the direction and reviewed every change.<br>
+<b>Role (Graduation project):</b> Planned and built it myself, with a little help from a friend, using AI coding tools (Claude Code and agy) along the way.<br>
 <sub><samp>React · TypeScript · Vite · Node.js + Express · MySQL · Redis · Google / Kakao Maps</samp></sub>
 </td>
 </tr>
