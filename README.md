@@ -31,7 +31,7 @@ A lab robot that exists twice: on a Raspberry Pi 5 and in Isaac Sim. The 14 × 2
 <td valign="top">
 <a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
 Quadruped patrol robot with a factory-safety mode and a night-guard mode with badge authentication. In the team's field demo on 2026-10-06, the robot completed its four-zone patrol route in about 6 minutes.<br><br>
-<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> LiDAR integration: LD19 relay firmware in C++ on an ESP32, mount-angle calibration, the ROS 2 pose bridge, and a tool that turns the LiDAR map into Isaac Sim walls. Also dashboard integration, patrol logic and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
+<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> LiDAR localization on a saved map and patrol route following, the LD19 relay firmware in C++ on an ESP32, mount-angle calibration, and a tool that turns the LiDAR map into collision walls for Isaac Sim. A teammate wrote the first version of mapping and localization. Also dashboard integration and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
 <sub><samp>LD19 LiDAR · ROS 2 · ESP32 (C++) · Isaac Sim (USD) · FastAPI</samp></sub>
 </td>
 </tr>
