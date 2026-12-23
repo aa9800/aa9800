@@ -1,16 +1,28 @@
-<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Robot simulation in Isaac Sim, vision on real robots. Top view of the simulated lab with the recorded patrol path.">
+<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Patrol robots, real and in Isaac Sim, and AI on small devices. The LiDAR patrol map and a photo of the four-legged MechaDog robot.">
 
 # Haedong Yeo
 
-**I build robot simulations in Isaac Sim and vision systems for real robots, and I measure both.**<br>
+**I build patrol robots, on real hardware and in Isaac Sim, and AI that runs on small devices.**<br>
 B.S. in Biotechnology with a double major in Computer Engineering, Konkuk University GLOCAL Campus (2026).<br>
-Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기기에 비전 시스템을 올립니다. 시뮬레이션도 실물도 측정해서 확인합니다.
+실제 로봇과 Isaac Sim에서 순찰 로봇을 만들고, 작은 기기에서 돌아가는 AI를 만듭니다. 만든 것은 측정해서 확인합니다.
 
 <samp><a href="https://aa9800.github.io">Portfolio (aa9800.github.io)</a> · <a href="mailto:a980000a@gmail.com">a980000a@gmail.com</a></samp>
 
 ## Selected Work
 
 <table>
+<tr>
+<td width="300" valign="top">
+<a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-robot.jpg" width="300" alt="The yellow four-legged MechaDog robot, with its LiDAR and camera mounted, walking along tape lines"></a><br>
+<sub>MechaDog on its demo route.</sub>
+</td>
+<td valign="top">
+<a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
+A four-legged patrol robot that works either as a night guard or as a factory safety checker. A person confirms alarms on the control screen and can stop the robot at any time. Our team won the Excellence Award (우수상) at the final showcase of a youth Physical AI work-experience program in December 2026.<br><br>
+<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Finding the robot's position on a LiDAR map and following the patrol route, the C++ firmware that sends LiDAR scans over Wi-Fi, and a tool that turns the map into walls in Isaac Sim. A teammate wrote the first version of mapping and localization. I also worked on the dashboard and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
+<sub><samp>LD19 LiDAR · ROS 2 · ESP32 (C++) · Isaac Sim (USD) · FastAPI</samp></sub>
+</td>
+</tr>
 <tr>
 <td width="300" valign="top">
 <a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-sim.jpg" width="300" alt="Isaac Sim render of the LabKeeper robot on the floor of the virtual lab"></a><br>
@@ -25,14 +37,14 @@ A robot for biotech labs, built twice: once on a Raspberry Pi 5 and once in Isaa
 </tr>
 <tr>
 <td width="300" valign="top">
-<a href="https://github.com/aa9800/mechadog"><img src="assets/mechadog-twin.jpg" width="300" alt="MechaDog control dashboard in 3D view with the built-in example factory scene"></a><br>
-<sub>3D control dashboard showing the built-in example factory scene.</sub>
+<a href="https://github.com/aa9800/travel-planner"><img src="assets/tripflow-planner.jpg" width="300" alt="TripFlow planner for a two-day Seoul trip: six ordered stops, walking times and a schematic route map"></a><br>
+<sub>The day planner on my development setup, without a map key.</sub>
 </td>
 <td valign="top">
-<a href="https://github.com/aa9800/mechadog"><b>MechaDog</b></a> · <a href="https://github.com/PJW-1/mechadog/releases/tag/demo-final">3-minute demo video</a><br>
-A four-legged patrol robot that works either as a night guard or as a factory safety checker. A person confirms alarms on the control screen and can stop the robot at any time. Our team won the Excellence Award (우수상) at the final showcase of a youth Physical AI work-experience program in December 2026.<br><br>
-<b>Role (Team of 3, original repo <a href="https://github.com/PJW-1/mechadog">PJW-1/mechadog</a>):</b> Finding the robot's position on a LiDAR map and following the patrol route, the C++ firmware that sends LiDAR scans over Wi-Fi, and a tool that turns the map into walls in Isaac Sim. A teammate wrote the first version of mapping and localization. I also worked on the dashboard and the Korean voice assistant. AI coding tools helped write the code; I was responsible for the LiDAR design, integration and tests on the real robot.<br>
-<sub><samp>LD19 LiDAR · ROS 2 · ESP32 (C++) · Isaac Sim (USD) · FastAPI</samp></sub>
+<a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
+Paste a YouTube travel video, and AI (Gemini, together with my own text rules) picks out the places in its subtitles. Each place is checked on Kakao Maps or Google Maps. You choose the places, and an optimizer orders them by travel time, meal times, opening hours and walking distance. Without a Gemini key, the rules work alone.<br><br>
+<b>Role (Graduation project):</b> Planned and built it myself, with a little help from a friend, using AI coding tools (Claude Code and agy) along the way.<br>
+<sub><samp>Gemini · Simulated annealing · React · TypeScript · Express · MySQL · Redis</samp></sub>
 </td>
 </tr>
 <tr>
@@ -65,18 +77,6 @@ Fragrance-blending web app with RAG curation, MCP tools, and Blender-rendered bo
 </tr>
 <tr>
 <td width="300" valign="top">
-<a href="https://github.com/aa9800/travel-planner"><img src="assets/tripflow-home.jpg" width="300" alt="TripFlow home page: hero banner, the four-step flow from video to shared route, and the language toggle"></a><br>
-<sub>Home page captured in a local development environment (English UI).</sub>
-</td>
-<td valign="top">
-<a href="https://github.com/aa9800/travel-planner"><b>TripFlow</b></a><br>
-Travel planner that extracts place candidates from YouTube travel video captions (yt-dlp, rule-based + optional Gemini), verifies them via Kakao Maps in Korea and Google Maps abroad, and displays per-day routes with leg travel times and distances once you arrange places by day. It does not auto-generate a full itinerary from a video alone.<br><br>
-<b>Role (Graduation project):</b> Planned and built it myself, with a little help from a friend, using AI coding tools (Claude Code and agy) along the way.<br>
-<sub><samp>React · TypeScript · Vite · Node.js + Express · MySQL · Redis · Google / Kakao Maps</samp></sub>
-</td>
-</tr>
-<tr>
-<td width="300" valign="top">
 <a href="https://github.com/aa9800/Mirea"><img src="assets/study-archive.jpg" width="300" alt="Study Archive list page with coursework entries"></a>
 </td>
 <td valign="top">
@@ -94,5 +94,5 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 | :--- | :--- |
 | **Physical AI & Edge** | Raspberry Pi 5 · Hailo-8L NPU · YOLO11n / NCNN · YOLOv8s / HEF · YOLOX-S / ONNX Runtime · LD19 LiDAR · ROS 2 · ESP32 (C++) |
 | **Simulation & 3D** | Isaac Sim · OpenUSD · Blender (Cycles) |
-| **LLM Tools & VLM** | Qwen2-VL-2B · RAG · MCP |
+| **LLM Tools & VLM** | Gemini API · Qwen2-VL-2B · RAG · MCP |
 | **Web & Backend** | React · TypeScript · Vite · FastAPI · WebSocket · Node.js · Express · MySQL · Redis · Supabase · Google / Kakao Maps |
