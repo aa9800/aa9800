@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Robot simulation in Isaac Sim, and vision on real robots. LabKeeper, MechaDog, NPU On-Device.">
+<img src="assets/banner.png" width="100%" alt="Haedong Yeo. Robot simulation in Isaac Sim, vision on real robots. Top view of the simulated lab with the recorded patrol path.">
 
 # Haedong Yeo
 
@@ -13,12 +13,12 @@ Isaac Sim으로 로봇 시뮬레이션을 만들고, 실제 로봇과 엣지 기
 <table>
 <tr>
 <td width="300" valign="top">
-<a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-twin.jpg" width="300" alt="LabKeeper digital twin top view of the lab (sample inventory)"></a><br>
-<sub>Digital twin view. Inventory shown is sample data served by a local mock, not the live lab.</sub>
+<a href="https://github.com/aa9800/LabBot"><img src="assets/labkeeper-sim.jpg" width="300" alt="Isaac Sim render of the LabKeeper robot on the floor of the virtual lab"></a><br>
+<sub>The simulated robot in the Isaac Sim lab.</sub>
 </td>
 <td valign="top">
 <a href="https://github.com/aa9800/LabBot"><b>LabKeeper</b></a><br>
-A robot for biotech labs, built twice: once on a Raspberry Pi 5 and once in Isaac Sim. One web console can control either of them.<br><br>
+A robot for biotech labs, built twice: once on a Raspberry Pi 5 and once in Isaac Sim. One web console can control either of them. One simulated patrol lap ended <a href="https://github.com/aa9800/LabBot/blob/main/docs/measurements/2026-12-22-isaac-patrol.md">0.16 m from its start</a>.<br><br>
 <b>Role (Team of 2):</b> The Isaac Sim lab and simulated robot, the software and vision on the real robot, and the backend. My teammate built the first web frontend. AI coding tools (Claude) helped write the code.<br>
 <sub><samp>Isaac Sim · OpenUSD · Raspberry Pi 5 · YOLO11n / NCNN</samp></sub>
 </td>
@@ -92,7 +92,7 @@ Coursework archive that auto-commits each entry to GitHub.<br><br>
 
 | Area | Stack |
 | :--- | :--- |
-| **Physical AI & Edge** | Raspberry Pi 5 · Hailo-8L NPU · YOLO11n / NCNN · YOLOv8s / HEF · YOLOX-S / ONNX Runtime · LiDAR |
-| **Simulation & 3D** | Isaac Sim · Blender (Cycles) |
+| **Physical AI & Edge** | Raspberry Pi 5 · Hailo-8L NPU · YOLO11n / NCNN · YOLOv8s / HEF · YOLOX-S / ONNX Runtime · LD19 LiDAR · ROS 2 · ESP32 (C++) |
+| **Simulation & 3D** | Isaac Sim · OpenUSD · Blender (Cycles) |
 | **LLM Tools & VLM** | Qwen2-VL-2B · RAG · MCP |
 | **Web & Backend** | React · TypeScript · Vite · FastAPI · WebSocket · Node.js · Express · MySQL · Redis · Supabase · Google / Kakao Maps |
